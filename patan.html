@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Patan - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+    .banner {
+      background-image: url('img/patan.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Patan
+  </div>
+
+  <div class="container">
+    <h2>Explore Patan</h2>
+    <p>
+      Patan, also known as Lalitpur, is one of the oldest cities in Nepal and a treasure trove of ancient culture, art, and architecture. Located just south of Kathmandu, Patan is famous for its rich Newar heritage, exquisite temples, and vibrant festivals.
+    </p>
+    <p>
+      The heart of Patan is its Durbar Square, a UNESCO World Heritage Site filled with intricately carved palaces, courtyards, and over 55 temples. Highlights include the Krishna Mandir, Hiranya Varna Mahavihar (Golden Temple), and the Patan Museum which showcases traditional Nepalese art and crafts.
+    </p>
+    <p>
+      Patan is renowned for its traditional crafts, especially metalwork, pottery, and woodcarving. Visitors can stroll through local markets and artisan workshops to witness craftsmen creating beautiful masterpieces using age-old techniques.
+    </p>
+    <p>
+      The city is also home to numerous festivals such as Rato Machhindranath Jatra and Bhoto Jatra that reflect its rich cultural tapestry. Its friendly atmosphere, historic charm, and delicious Newari cuisine make Patan a must-visit destination.
+    </p>
+    <p>
+      Patan offers a perfect blend of history, spirituality, and living culture, providing travelers with an immersive experience into Nepal’s artistic soul.
+    </p>
+
+    <div class="gallery">
+      <img src="img/patan2.jpg" alt="Patan Durbar Square">
+      <img src="img/patan1.jpg" alt="Krishna Mandir">
+      <img src="img/patan3.jpg" alt="Newar artisans at work">
+    </div>
+  </div>
+</body>
+</htm

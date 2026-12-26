@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bardiya National Park - Pahuna.com</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    nav {
+      background-color: rgba(51, 51, 51, 0.9);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+    }
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+    .banner {
+      background-image: url('img/bardiya.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 10px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    }
+    .container h1 {
+      color: #b71c1c;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+    .container img.main-img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    .container p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+    .gallery {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+    .gallery img {
+      width: 30%;
+      border-radius: 10px;
+      height: 200px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    @media (max-width: 768px) {
+      .gallery img {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Join Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Welcome to Bardiya National Park
+  </div>
+
+  <div class="container">
+    <h1>Explore Bardiya National Park</h1>
+    <p>
+      Bardiya National Park is one of the largest and most undisturbed protected areas in the Terai region of Nepal. Located in the western part of the country, it is a haven for wildlife lovers and adventure seekers.
+    </p>
+    <p>
+      The park is home to Bengal tigers, one-horned rhinoceroses, wild elephants, gharials, swamp deer, and over 400 species of birds. Jungle safaris, elephant rides, and rafting trips along the Karnali River are some of the most popular activities here.
+    </p>
+    <p>
+      Unlike the more commercialized parks, Bardiya offers a tranquil and authentic wilderness experience with fewer tourists, making it perfect for those who want to immerse themselves in nature.
+    </p>
+    <p>
+      The best time to visit Bardiya is between October and April, when the weather is pleasant and wildlife sightings are more common.
+    </p>
+
+    <div class="gallery">
+      <img src="img/bardiya1.jpg" alt="Karnali River Sunset">
+      <img src="img/bardiya2.jpg" alt="Elephant in Bardiya">
+      <img src="img/bardiya3.jpg" alt="Bardiya Landscape">
+    </div>
+  </div>
+</body>
+</html>

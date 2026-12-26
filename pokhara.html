@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokhara - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+
+    .banner {
+      background-image: url('img/pokhara1.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Pokhara
+  </div>
+
+  <div class="container">
+    <h2>Discover Pokhara</h2>
+    <p>
+      Pokhara, located 200 kilometers west of Kathmandu, is a stunningly beautiful valley that serves as a gateway to the Annapurna region. Famous for its breathtaking natural beauty, Pokhara boasts serene lakes, awe-inspiring views of the Himalayas, lush green hills, and an abundance of adventure activities.
+    </p>
+
+    <p>
+      The city is best known for Phewa Lake, a calm body of water ideal for boating and surrounded by scenic cafes and hills. On a clear day, the reflection of Mount Machapuchare (Fishtail) on the lake creates a picture-perfect view. The lakeside area is the most popular tourist zone, featuring restaurants, hotels, shops, yoga studios, and lively nightlife.
+    </p>
+
+    <p>
+      Adventurers will find no shortage of excitement in Pokhara. The city is one of the top destinations in the world for paragliding, offering flights from Sarangkot Hill with sweeping views of the valley, lake, and snowcapped peaks. Other adrenaline-pumping activities include zip-lining, ultra-light flights, mountain biking, and white-water rafting on the Seti River.
+    </p>
+
+    <p>
+      For cultural and spiritual travelers, Pokhara houses several notable sites: the World Peace Pagoda, which offers panoramic views of the Annapurna range; the Tal Barahi Temple, located on an island in the lake; and the ancient Bindhyabasini Temple, an important pilgrimage site. The city is also home to the International Mountain Museum, which showcases Nepal’s mountaineering history, famous expeditions, and the cultural heritage of the Himalayan people.
+    </p>
+
+    <p>
+      Trekking enthusiasts use Pokhara as the base for journeys to Annapurna Base Camp, Poon Hill, Mardi Himal, and the Annapurna Circuit. Many trekkers spend several days here before and after their hikes to rest, relax, and enjoy the tranquil environment.
+    </p>
+
+    <p>
+      Pokhara experiences a mild climate throughout the year. Spring (March–May) and autumn (September–November) are the best seasons to visit, offering clear skies, pleasant temperatures, and the best visibility of the mountains. Monsoon season brings heavy rain but also lush landscapes.
+    </p>
+
+    <p>
+      Whether you're seeking adventure, relaxation, culture, or natural beauty, Pokhara has something for everyone. It's a must-visit destination for anyone traveling to Nepal.
+    </p>
+
+    <div class="gallery">
+      <img src="img/pokhara2.jpg" alt="Phewa Lake">
+      <img src="img/pokhara3.jpg" alt="World Peace Pagoda">
+      <img src="img/pokhara4.jpg" alt="Paragliding in Pokhara">
+    </div>
+  </div>
+
+
+</body>
+</html>

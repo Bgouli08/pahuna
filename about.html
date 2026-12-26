@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Pahuna.com</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    /* Navbar */
+    nav {
+      background: linear-gradient(90deg, #1a1a1a, #333);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    }
+
+    .logo {
+      color: #ffcc00;
+      font-weight: 700;
+      font-size: 22px;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      background: #ffcc00;
+      color: #222;
+    }
+
+    /* Banner */
+    .about-banner {
+      background-image: url('img/nepal1.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.8rem;
+      font-weight: bold;
+      text-align: center;
+      position: relative;
+    }
+
+    .about-banner::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .about-banner span {
+      position: relative;
+      z-index: 1;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* About Content */
+    .about-content {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      margin-top: -50px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .about-content h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      border-left: 5px solid #ff6600;
+      padding-left: 12px;
+    }
+
+    .about-content p {
+      font-size: 1.1rem;
+      margin-bottom: 18px;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #ff6600;
+    }
+
+    /* Footer */
+    footer {
+      background: #1a1a1a;
+      color: #ccc;
+      padding: 50px 10%;
+      margin-top: 50px;
+    }
+
+    footer h2, footer h3 {
+      color: #ffcc00;
+      margin-bottom: 15px;
+    }
+
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffcc00;
+    }
+
+    footer .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    footer .footer-section {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer li {
+      margin: 8px 0;
+    }
+
+    footer .qr img {
+      width: 150px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    footer .bottom {
+      text-align: center;
+      margin-top: 30px;
+      border-top: 1px solid #444;
+      padding-top: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <div class="about-banner">
+    <span>Get to Know Us</span>
+  </div>
+
+  <!-- About Content -->
+  <div class="about-content">
+    <h2>Welcome to <span class="highlight">Pahuna.com</span></h2>
+    <p>
+      Pahuna.com is your trusted travel guide to the most breathtaking and culturally rich destinations across Nepal. Our mission is to showcase the natural beauty, heritage, and spirit of Nepal to the world, making travel more accessible and inspiring for everyone.
+    </p>
+    <p>
+      Founded by a team of passionate explorers, storytellers, and locals, Pahuna.com curates detailed destination insights, visual journeys, and cultural highlights to help tourists plan meaningful adventures. From the towering peaks of Mustang to the serene shores of Tilicho Lake, we cover it all.
+    </p>
+    <p>
+      We believe in responsible tourism, supporting local communities, and preserving Nepal's heritage. Your journey with us isn't just about places — it's about connecting with people, traditions, and stories that make Nepal truly magical.
+    </p>
+    <p>
+      <span class="highlight">Thank you for traveling with purpose.</span> We’re here to guide you every step of the way.
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h2>Pahuna.com</h2>
+        <p><strong>Email:</strong> pahunanp22@gmail.com</p>
+        <p><strong>Phone:</strong> 9778379392</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Useful Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html">Join Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section qr">
+        <h3>Donate</h3>
+        <p>Every contribution helps us showcase Nepal to the world.</p>
+        <img src="img/qr.png" alt="Donate QR">
+      </div>
+    </div>
+    <div class="bottom">© 2025 Pahuna.com. All Rights Reserved.</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tilicho Lake - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+    .banner {
+      background-image: url('img/tilicho.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Tilicho Lake
+  </div>
+
+  <div class="container">
+    <h2>Discover Tilicho Lake</h2>
+    <p>
+      Tilicho Lake is one of the highest lakes in the world, situated at an altitude of about 4,919 meters in the Annapurna range of Nepal. Known for its pristine turquoise waters surrounded by snow-capped peaks, Tilicho is a popular trekking destination for adventurers and nature lovers.
+    </p>
+    <p>
+      The lake lies within the Annapurna Conservation Area and is accessible via the Tilicho Base Camp trek, which offers stunning mountain views, diverse landscapes, and a chance to experience the rich cultural heritage of the Gurung and Thakali communities.
+    </p>
+    <p>
+      Tilicho Lake holds spiritual significance for both Hindus and Buddhists. It is believed to be the abode of Lord Shiva and features prominently in local legends and pilgrimages.
+    </p>
+    <p>
+      Trekkers visiting Tilicho can enjoy breathtaking panoramic vistas of the Annapurna massif, Dhaulagiri, and other Himalayan giants. The challenging trail crosses high passes, deep valleys, and alpine meadows, making it an unforgettable journey.
+    </p>
+    <p>
+      The best time to visit Tilicho Lake is during the spring (March to May) and autumn (September to November) seasons when the weather is clear and trekking conditions are favorable.
+    </p>
+    <p>
+      With its combination of natural beauty, cultural richness, and adventure, Tilicho Lake is a must-see destination for anyone exploring Nepal’s mountain treasures.
+    </p>
+
+    <div class="gallery">
+      <img src="img/tilicho1.jpg" alt="Tilicho Lake turquoise waters" />
+      <img src="img/tilicho2.jpg" alt="Surrounding Annapurna peaks" />
+      <img src="img/tilicho3.jpg" alt="Trekking trail near Tilicho" />
+    </div>
+  </div>
+</body>
+</html>
+
+

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mustang - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+    .banner {
+      background-image: url('img/mustang.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Mustang
+  </div>
+
+  <div class="container">
+    <h2>Explore Mustang</h2>
+    <p>
+      Mustang, often called the “Last Forbidden Kingdom,” is a remote and culturally rich region located in the rain-shadowed northern part of Nepal. Nestled between the Himalayas and the Tibetan plateau, Mustang offers a unique blend of natural beauty, ancient Tibetan culture, and rugged landscapes.
+    </p>
+    <p>
+      The walled city of Lo Manthang is the historic capital of Upper Mustang and features ancient monasteries, traditional Tibetan architecture, and narrow cobblestone streets. Mustang’s preserved culture, customs, and language provide an extraordinary glimpse into a world relatively untouched by modernization.
+    </p>
+    <p>
+      Trekking in Mustang is an unforgettable experience. Visitors encounter desert-like landscapes, deep canyons, and vast vistas of the Annapurna and Dhaulagiri ranges. The Kali Gandaki Gorge, one of the deepest in the world, runs through the region, offering breathtaking views and adventure opportunities.
+    </p>
+    <p>
+      Mustang’s spiritual heritage is reflected in its many Buddhist monasteries and caves with ancient wall paintings. The Tiji Festival, celebrated annually in Lo Manthang, is a vibrant cultural event with masked dances, music, and rituals that attract visitors from around the world.
+    </p>
+    <p>
+      Permits are required to visit Upper Mustang due to its fragile environment and cultural importance, making the journey exclusive and well-regulated. The best times to visit are spring (March to May) and autumn (September to November) when the weather is pleasant and clear.
+    </p>
+    <p>
+      Whether you’re seeking adventure, culture, or solitude, Mustang promises an extraordinary journey into one of Nepal’s most mystical and awe-inspiring regions.
+    </p>
+
+    <div class="gallery">
+      <img src="img/mustang1.jpg" alt="Lo Manthang walled city" />
+      <img src="img/mustang2.jpg" alt="Marpha" />
+      <img src="img/mustang3.jpg" alt="Kali Gandaki Gorge" />
+    </div>
+  </div>
+</body>
+</html>

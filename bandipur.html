@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bandipur - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+
+    .banner {
+      background-image: url('img/bandipur.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Bandipur
+  </div>
+
+  <div class="container">
+    <h2>Explore Bandipur</h2>
+    <p>
+      Bandipur is a picturesque hilltop town in the Tanahun District of Nepal, situated between Kathmandu and Pokhara. It is renowned for its preserved cultural heritage, traditional Newari architecture, and panoramic mountain views of the Himalayas, including Dhaulagiri, Annapurna, Manaslu, and Langtang.
+    </p>
+
+    <p>
+      Once a prosperous trading center on the India-Tibet trade route, Bandipur has retained its centuries-old charm with beautifully preserved buildings, carved wooden balconies, and cobblestone streets. The absence of vehicular traffic in the town center adds to its timeless atmosphere, making it ideal for walking and relaxing.
+    </p>
+
+    <p>
+      Bandipur offers numerous attractions for visitors. The Tundikhel viewpoint presents sweeping views of the surrounding hills and peaks, while Thani Mai Temple, perched on a ridge, is a popular sunrise and sunset spot. Siddha Gufa, one of Nepal’s largest caves, invites adventure seekers with its dark chambers filled with stalactites and stalagmites.
+    </p>
+
+    <p>
+      Culturally, Bandipur is home to Newar, Magar, and Gurung communities. Festivals like Indra Jatra and Maghe Sankranti are celebrated with enthusiasm, allowing travelers to experience authentic local traditions. Visitors can stay in heritage hotels or homestays that offer insight into Bandipur’s architecture, cuisine, and customs.
+    </p>
+
+    <p>
+      In addition to its heritage, Bandipur is surrounded by beautiful nature trails and terraced fields. Hikes to nearby villages and hills provide peaceful escapes and allow exploration of rural life and wildlife. You might spot langurs, deer, or exotic birds in the nearby forests.
+    </p>
+
+    <p>
+      Bandipur is easily accessible via a short drive from the Dumre Bazaar junction on the Prithvi Highway. Despite being less commercialized than other tourist spots, its charm lies in the quiet, authentic atmosphere and breathtaking views that make it a hidden gem in Nepal.
+    </p>
+
+    <p>
+      Whether you're drawn by culture, history, scenery, or simply peace and relaxation, Bandipur promises a memorable and enriching experience.
+    </p>
+
+    <div class="gallery">
+      <img src="img/bandipur1.jpg" alt="Bandipur street view">
+      <img src="img/bandipur2.jpg" alt="View from Thani Mai Temple">
+      <img src="img/bandipur3.jpg" alt="Traditional Newari architecture">
+    </div>
+  </div>
+</body>
+</html

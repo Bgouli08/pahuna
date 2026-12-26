@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annapurna - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+
+    .banner {
+      background-image: url('img/annapurna3.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Annapurna
+  </div>
+
+  <div class="container">
+  <h1>Discover Annapurna</h1>
+    <p>
+      Annapurna is one of Nepal's most iconic mountain ranges and a beloved trekking destination for adventurers from around the globe. Located in north-central Nepal, the Annapurna region includes some of the highest peaks in the world, with Annapurna I standing at 8,091 meters (26,545 ft).
+    </p>
+    <p>
+      The region is part of the Annapurna Conservation Area, Nepal’s first and largest conservation area, which hosts rich biodiversity, cultural heritage, and awe-inspiring Himalayan scenery. Trekking routes such as the Annapurna Circuit and Annapurna Base Camp offer a wide variety of experiences—from subtropical forests to alpine meadows and glacial landscapes.
+    </p>
+    <p>
+      Villages along the trek, such as Ghorepani, Chhomrong, and Manang, offer warm hospitality and glimpses into the traditional lifestyles of Gurung and Thakali communities. The panoramic views of Annapurna, Machhapuchhre (Fishtail), and Dhaulagiri leave trekkers speechless.
+    </p>
+    <p>
+      The Annapurna region is not just a trek—it’s a spiritual and emotional journey into the heart of the Himalayas, attracting nature lovers, photographers, and adventure seekers alike.
+    </p>
+
+
+    <div class="gallery">
+    <img src="img/annapurna3.jpg" alt="Far View">
+      <img src="img/annapurna2.jpg" alt="Annapurna II">
+      <img src="img/annapurna4.jpg" alt="Base Camp">
+    </div>
+  </div>
+
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gosaikunda - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+    .banner {
+      background-image: url('img/gosaikunda.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donation.html">Help Us</a>    </div>
+  </nav>
+
+  <div class="banner">
+    Gosaikunda
+  </div>
+
+  <div class="container">
+    <h2>Discover Gosaikunda</h2>
+    <p>
+      Gosaikunda is a sacred alpine freshwater lake situated at an altitude of about 4,380 meters in the Langtang National Park of Nepal. It holds immense religious significance for both Hindus and Buddhists, with many pilgrims trekking here annually, especially during the Janai Purnima festival.
+    </p>
+    <p>
+      The lake is surrounded by rugged mountains and snow-capped peaks, creating a pristine and serene environment. Gosaikunda is considered the abode of Lord Shiva, and according to legend, the lake was formed when Shiva struck the ground with his trident to release holy water.
+    </p>
+    <p>
+      The trek to Gosaikunda is popular among adventure seekers and nature lovers, offering breathtaking views of the Himalayas, rhododendron forests, and alpine meadows. The trail typically begins at Dhunche and passes through quaint villages and scenic landscapes.
+    </p>
+    <p>
+      Besides the main lake, there are several smaller lakes in the vicinity, collectively known as the Gosaikunda Lake Cluster. These lakes are habitats for diverse flora and fauna, including migratory birds.
+    </p>
+    <p>
+      Trekking to Gosaikunda is best done between May and October, when the weather is favorable. The area offers limited accommodations, mostly basic lodges and teahouses, preserving its natural and spiritual charm.
+    </p>
+    <p>
+      For those interested in spirituality, adventure, or natural beauty, Gosaikunda offers an unforgettable Himalayan experience.
+    </p>
+
+    <div class="gallery">
+      <img src="img/gosaikunda1.jpg" alt="Gosaikunda lake in summer" />
+      <img src="img/gosaikunda2.jpg" alt="Snowy peaks surrounding Gosaikunda" />
+      <img src="img/gosaikunda3.jpg" alt="Pilgrims at Gosaikunda" />
+    </div>
+  </div>
+</body>
+</htm

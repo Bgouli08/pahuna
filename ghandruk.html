@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghandruk - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+
+    .banner {
+      background-image: url('img/ghandruk.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+              <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donation.html">Help Us</a>>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Ghandruk
+  </div>
+
+  <div class="container">
+    <h2>Discover Ghandruk</h2>
+    <p>
+      Ghandruk is a charming mountain village in the Annapurna region of Nepal, located at an altitude of approximately 2,012 meters above sea level. It is widely recognized for its incredible Himalayan views, traditional Gurung culture, and as a popular stop for trekkers heading toward the Annapurna Base Camp and Ghorepani.
+    </p>
+
+    <p>
+      One of the main attractions of Ghandruk is the stunning view it offers of Annapurna South, Hiunchuli, and Machapuchare (Fishtail). Early mornings and sunsets in the village provide breathtaking panoramas of snowcapped peaks that appear incredibly close.
+    </p>
+
+    <p>
+      Ghandruk is predominantly inhabited by the Gurung community, one of Nepal’s major ethnic groups known for their bravery, hospitality, and rich traditions. Tourists visiting Ghandruk often explore the Gurung Museum, where they can see traditional garments, tools, and learn about the village's military history with the British Gurkha Army.
+    </p>
+
+    <p>
+      The village is filled with traditional stone houses, narrow paths, and terraced fields. Local homestays offer a warm and authentic experience of rural Nepali life, often including homemade meals, cultural performances, and a genuine connection with the villagers.
+    </p>
+
+    <p>
+      For nature enthusiasts, Ghandruk offers pristine surroundings with blooming rhododendron forests (especially vibrant in spring), clean air, and birdwatching opportunities. The village is also the starting or ending point for treks like Ghandruk Loop, Annapurna Base Camp (ABC), and Poon Hill.
+    </p>
+
+    <p>
+      Reaching Ghandruk typically involves a scenic drive from Pokhara followed by a short trek. The trail is moderate and suitable even for beginner trekkers and families. The journey offers an excellent opportunity to connect with nature and rural landscapes of Nepal.
+    </p>
+
+    <p>
+      Overall, Ghandruk is a peaceful haven for those seeking cultural immersion, stunning Himalayan scenery, and traditional Nepali hospitality. It remains one of the most accessible and rewarding villages in the Himalayas for tourists.
+    </p>
+
+    <div class="gallery">
+      <img src="img/ghandruk1.jpg" alt="View of Ghandruk Village">
+      <img src="img/ghandruk2.jpg" alt="Traditional Gurung House">
+      <img src="img/ghandruk3.jpg" alt="Sunrise over Annapurna">
+    </div>
+  </div>
+</body>
+</html>

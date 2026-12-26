@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lumbini - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+
+    .banner {
+      background-image: url('img/lumbini.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Lumbini
+  </div>
+
+  <div class="container">
+    <h2>Discover Lumbini</h2>
+    <p>
+      Lumbini, located in the Rupandehi District of Nepal, is the birthplace of Lord Buddha and one of the most significant pilgrimage sites for Buddhists worldwide. Recognized as a UNESCO World Heritage Site, Lumbini draws pilgrims and tourists alike to its serene gardens, ancient ruins, and sacred monasteries.
+    </p>
+    <p>
+      The sacred Mayadevi Temple marks the exact spot where Queen Mayadevi gave birth to Prince Siddhartha Gautama (Buddha) over 2,500 years ago. The temple complex contains ruins dating back to the 3rd century BCE and a sacred pond believed to be where the queen bathed before giving birth.
+    </p>
+    <p>
+      Around Lumbini, you'll find a peaceful monastic zone with monasteries built by Buddhist communities from countries such as Thailand, China, Japan, and Myanmar. Each monastery showcases unique architecture and cultural heritage, contributing to the spiritual ambiance of the area.
+    </p>
+    <p>
+      The Ashoka Pillar, erected by Emperor Ashoka in the 3rd century BCE, stands as a symbol of the historical importance of Lumbini. Nearby, the Lumbini Museum offers insights into Buddha’s life and teachings through artifacts, sculptures, and educational displays.
+    </p>
+    <p>
+      Annual festivals, meditation retreats, and international Buddhist conferences are held in Lumbini, enriching the cultural and spiritual experience for visitors. The lush gardens, lotus ponds, and tranquil pathways make it an ideal destination for reflection and peace.
+    </p>
+    <p>
+      Lumbini is accessible by road and air, with nearby airports in Bhairahawa and regular bus services from Kathmandu and Pokhara. Numerous hotels, guesthouses, and monasteries provide accommodations catering to all budgets.
+    </p>
+    <p>
+      Whether you're a spiritual seeker, history enthusiast, or curious traveler, Lumbini offers a profound glimpse into the origins of Buddhism and a chance to experience one of Nepal’s most revered sites.
+    </p>
+
+    <div class="gallery">
+      <img src="img/lumbini1.jpg" alt="Mayadevi Temple" >
+      <img src="img/lumbini2.jpg" alt="Ashoka Pillar">
+      <img src="img/lumbini3.jpg" alt="Monasteries in Lumbini">
+    </div>
+  </div>
+</body>
+</html>

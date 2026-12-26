@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pahuna.com - Explore Nepal</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f9;
+      scroll-behavior: smooth;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: linear-gradient(90deg, #1a1a1a, #333);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    }
+
+    .logo {
+      color: #ffcc00;
+      font-size: 22px;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 14px;
+      font-weight: 500;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      background: #ffcc00;
+      color: #222;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 90vh;
+      background-image: url('img/mt2.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero div {
+      position: relative;
+      z-index: 1;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      font-weight: 300;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 50px 5%;
+    }
+
+    .place-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .place-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .place-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    }
+
+    .place-card:hover img {
+      transform: scale(1.1);
+    }
+
+    .place-card h3 {
+      text-align: center;
+      margin: 15px 0 8px;
+      color: #222;
+    }
+
+    .place-card a {
+      display: block;
+      text-align: center;
+      margin-bottom: 15px;
+      color: #ff6600;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .place-card a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: #1a1a1a;
+      color: #ccc;
+      padding: 50px 10%;
+      margin-top: 40px;
+    }
+
+    footer h2, footer h3 {
+      color: #ffcc00;
+      margin-bottom: 15px;
+    }
+
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffcc00;
+    }
+
+    footer .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    footer .footer-section {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer li {
+      margin: 8px 0;
+    }
+
+    footer .qr img {
+      width: 150px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    footer .bottom {
+      text-align: center;
+      margin-top: 30px;
+      border-top: 1px solid #444;
+      padding-top: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div>
+      <h1>Welcome to Pahuna.com</h1>
+      <p>Explore Nepal's Most Beautiful Destinations</p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="place-card">
+      <img src="img/kathmandu.jpg" alt="Kathmandu">
+      <h3>Kathmandu</h3>
+      <a href="kathmandu.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/annapurna.jpg" alt="Annapurna">
+      <h3>Annapurna</h3>
+      <a href="annapurna.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/pokhara.jpg" alt="Pokhara">
+      <h3>Pokhara</h3>
+      <a href="pokhara.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/lumbini1.jpg" alt="Lumbini">
+      <h3>Lumbini</h3>
+      <a href="lumbini.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/mustang.jpg" alt="Mustang">
+      <h3>Mustang</h3>
+      <a href="mustang.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/mt1.jpg" alt="Everest">
+      <h3>Mt. Everest</h3>
+      <a href="everest.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/chitwan.jpg" alt="Chitwan">
+      <h3>Chitwan National Park</h3>
+      <a href="chitwan.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/bandipur.jpg" alt="Bandipur">
+      <h3>Bandipur</h3>
+      <a href="bandipur.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/ghandruk.jpg" alt="Ghandruk">
+      <h3>Ghandruk</h3>
+      <a href="ghandruk.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/tilicho.jpg" alt="Tilicho Lake">
+      <h3>Tilicho Lake</h3>
+      <a href="tilicho.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/ilam.jpg" alt="Ilam">
+      <h3>Ilam</h3>
+      <a href="ilam.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/gosaikunda.jpg" alt="Gosaikunda">
+      <h3>Gosaikunda</h3>
+      <a href="gosaikunda.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/bhaktapur.jpg" alt="Bhaktapur">
+      <h3>Bhaktapur</h3>
+      <a href="bhaktapur.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/bardiya.jpg" alt="Bardiya">
+      <h3>Bardiya National Park</h3>
+      <a href="bardiya.html">View More</a>
+    </div>
+    <div class="place-card">
+      <img src="img/patan.jpg" alt="Patan">
+      <h3>Patan</h3>
+      <a href="patan.html">View More</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h2>Pahuna.com</h2>
+        <p><strong>Email:</strong> pahunanp22@gmail.com</p>
+        <p><strong>Phone:</strong> 9778379392</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Useful Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html">Join Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section qr">
+        <h3>Donate</h3>
+        <p>Every contribution helps us showcase Nepal to the world.</p>
+        <img src="img/qr.png" alt="Donate QR">
+      </div>
+    </div>
+    <div class="bottom">© 2025 Pahuna.com. All Rights Reserved.</div>
+  </footer>
+</body>
+</html>

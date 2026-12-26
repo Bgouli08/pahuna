@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Everest - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+
+    .banner {
+      background-image: url('img/everest.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Everest
+  </div>
+
+  <div class="container">
+    <h2>Explore Everest</h2>
+    <p>
+      Mount Everest, known as Sagarmatha in Nepali and Chomolungma in Tibetan, is the world’s highest peak, standing at an astonishing 8,848.86 meters (29,031.7 feet) above sea level. Located in the Khumbu region of northeastern Nepal, Everest is not just a mountain—it is a symbol of human endurance and adventure.
+    </p>
+
+    <p>
+      The Everest region, part of the Sagarmatha National Park, is a UNESCO World Heritage Site and home to dramatic landscapes, towering peaks, and Sherpa villages. The journey to Everest Base Camp (EBC) is one of the most iconic treks in the world, attracting thousands of trekkers and climbers each year. The trek typically begins with a thrilling flight to Lukla, followed by stops in Namche Bazaar, Tengboche, Dingboche, and Gorakshep.
+    </p>
+
+    <p>
+      Along the way, trekkers experience unique Sherpa culture, centuries-old monasteries, yak caravans, and views of stunning mountains like Lhotse, Nuptse, Ama Dablam, and of course, Everest. The hospitality and resilience of the Sherpa people, who have lived in the harsh Himalayan conditions for generations, add a meaningful cultural layer to the journey.
+    </p>
+
+    <p>
+      The highlight for many is reaching Everest Base Camp at 5,364 meters (17,598 ft) or hiking up Kala Patthar (5,545 meters) for the most iconic close-up views of the Everest summit. Other adventure options include high passes like Cho La, Gokyo Lakes Trek, or even attempting the Everest climb itself (for experienced mountaineers).
+    </p>
+
+    <p>
+      The best seasons to trek in the Everest region are spring (March to May) and autumn (late September to November), when the skies are clear, and the mountain views are most spectacular. While challenging, the trek offers rewarding natural scenery, high-altitude thrills, and life-changing memories.
+    </p>
+
+    <p>
+      For those unable to trek, helicopter tours to Everest Base Camp or scenic flights from Kathmandu offer breathtaking aerial views of the Himalayas. These options allow more travelers to witness the majesty of Everest from above.
+    </p>
+
+    <p>
+      Mount Everest continues to inspire adventurers, nature lovers, and spiritual seekers alike. Whether through trekking, climbing, or simply admiring from afar, a journey to Everest is an unforgettable experience that connects people with nature’s grandest creation.
+    </p>
+
+    <div class="gallery">
+      <img src="img/everest1.jpg" alt="Mount Everest peak">
+      <img src="img/everest2.jpg" alt="Trekking route to Everest Base Camp">
+      <img src="img/everest3.jpg" alt="Sherpa village and Himalayas">
+    </div>
+  </div>
+</body>
+</html>
+S

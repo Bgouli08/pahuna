@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitwan National Park - Pahuna.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+    }
+
+    .logo {
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 6px 12px;
+      transition: background 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #555;
+      border-radius: 5px;
+    }
+
+    .banner {
+      background-image: url('img/chitwan.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.7;
+      animation: fadeSlide 1.2s ease-in-out;
+    }
+
+    .container h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: calc(33% - 10px);
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <div class="banner">
+    Chitwan National Park
+  </div>
+
+  <div class="container">
+    <h2>Explore Chitwan National Park</h2>
+    <p>
+      Chitwan National Park, established in 1973, is Nepal’s first national park and a UNESCO World Heritage Site. Located in the subtropical lowlands of the Terai region, the park spans over 932 square kilometers and is one of the best wildlife viewing destinations in Asia.
+    </p>
+
+    <p>
+      Chitwan is home to a wide array of flora and fauna. The park shelters endangered species like the one-horned rhinoceros, Bengal tiger, Asian elephant, sloth bear, and gharial crocodile. Bird enthusiasts will also find paradise here, with over 500 species of birds including peacocks, hornbills, and kingfishers.
+    </p>
+
+    <p>
+      Popular activities inside the park include jungle safaris on jeeps or elephant-back, canoe rides on the Rapti River, nature walks, birdwatching, and visits to the Gharial Breeding Center. Jeep safaris are highly recommended for covering more area and increasing chances of spotting rare wildlife.
+    </p>
+
+    <p>
+      The Tharu community, indigenous to the Terai, adds cultural depth to the Chitwan experience. Visitors can explore traditional Tharu villages, enjoy their folk dances, and learn about their resilient way of life in harmony with nature.
+    </p>
+
+    <p>
+      The best time to visit Chitwan is from October to March when the weather is pleasant, and animals are more visible. However, spring and early summer also bring vibrant wildlife activity. Accommodations range from luxury lodges to budget guesthouses around Sauraha and Meghauli.
+    </p>
+
+    <p>
+      Whether you're an adventure seeker or a nature lover, Chitwan National Park offers a remarkable blend of jungle wilderness, cultural encounters, and unforgettable safari experiences.
+    </p>
+
+    <div class="gallery">
+      <img src="img/chitwan1.jpg" alt="One-horned rhinoceros in Chitwan">
+      <img src="img/chitwan2.jpg" alt="Elephant safari in the jungle">
+      <img src="img/chitwan3.jpg" alt="Canoeing in the Rapti River">
+    </div>
+  </div>
+</body>
+</html

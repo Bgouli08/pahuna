@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact us - Pahuna.com</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    /* Navbar */
+    nav {
+      background: linear-gradient(90deg, #1a1a1a, #333);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    }
+
+    .logo {
+      color: #ffcc00;
+      font-weight: 700;
+      font-size: 22px;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      background: #ffcc00;
+      color: #222;
+    }
+
+    /* Banner */
+    .about-banner {
+      background-image: url('img/nepal1.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.8rem;
+      font-weight: bold;
+      text-align: center;
+      position: relative;
+    }
+
+    .about-banner::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .about-banner span {
+      position: relative;
+      z-index: 1;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* About Content */
+    .about-content {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      margin-top: -50px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .about-content h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      border-left: 5px solid #ff6600;
+      padding-left: 12px;
+    }
+
+    .about-content p {
+      font-size: 1.1rem;
+      margin-bottom: 18px;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #ff6600;
+    }
+    /* Contact form styles */
+    .contact-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: calc(100vh - 70px);
+      padding: 40px 20px;
+    }
+
+    .contact-form {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .contact-form h2 {
+      text-align: center;
+      color: #b71c1c;
+      margin-bottom: 25px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: 0.3s ease;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      border-color: #d32f2f;
+      background-color: #fff7f7;
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 12px;
+      background-color: #d32f2f;
+      color: white;
+      font-size: 16px;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .contact-form button:hover {
+      background-color: #b71c1c;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+      }
+      .nav-links {
+        margin-top: 10px;
+        margin-left: 0;
+        gap: 15px;
+        width: 100%;
+        justify-content: center;
+      }
+      .nav-links a {
+        padding: 10px 15px;
+        font-size: 18px;
+      }
+      .logo span {
+        font-size: 18px;
+      }
+      .contact-form {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+   <nav>
+    <a href="index.html" class="logo">Pahuna.com</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="donation.html">Help Us</a>
+    </div>
+  </nav>
+
+
+  <div class="contact-wrapper">
+    <form class="contact-form" action="https://formspree.io/f/mnnzqbyy" method="POST">
+      <h2>Contact Us</h2>
+
+      <label for="email">Your Email</label>
+      <input type="email" name="email" id="email" placeholder="your@email.com" required />
+
+      <label for="message">Your Message ( With Name )</label>
+      <textarea name="message" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+<script>
+  // Get current page filename
+  const currentPage = window.location.pathname.split("/").pop();
+
+  // Select all nav links
+  const navLinks = document.querySelectorAll('.nav-links a');
+
+  navLinks.forEach(link => {
+    // Remove active from all first
+    link.classList.remove('active');
+
+    // If link href matches current page, add active class
+    if(link.getAttribute('href') === currentPage) {
+      link.classList.add('active');
+    }
+  });
+</script>
+</body>
+</html>
